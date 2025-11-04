@@ -1,0 +1,21 @@
+body{
+    background-color:rgb(255, 255, 230);
+}
+h1{
+    text-align: center;
+    color: rgb(149, 45, 180);
+}
+h2{
+    text-align: center;
+}
+h4{
+    color: rgb(149, 45, 180);
+    font-size: 16px;
+    text-align: center;
+}
+img{
+    display: block;/*garantir que fique centralizada*/
+    margin: 0 auto; 
+    width: 400px;
+    height: 510px;
+} 

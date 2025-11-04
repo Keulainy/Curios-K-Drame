@@ -1,0 +1,105 @@
+html, body{
+    margin:auto;
+}
+h2{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+h1{
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: center;
+}
+h4{
+    color: rgb(149, 45, 180);
+    font-size: 16px;
+    text-align: center;
+}
+/*ESTILIZANDO O HTML PRINCI*/
+.princi h1{
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: center;
+}
+.princi h4{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    color: black;
+}
+.princi span{
+    color: rgb(214, 109, 162);
+}
+.princi img{
+    display: block;
+    margin: auto;
+}
+
+/*ESTILIZANDO O HTML DORAMA*/
+.dorama table{
+    width: 200px; /*largura da tabela */
+    text-align: center;
+    margin-left: auto; /* esquerda */
+    margin-right: auto; /* direita */
+    border: 5px solid rgb(149, 45, 180);
+}
+.dorama table a{
+    text-decoration: none; /* Remover o sublinhado padrão dos links */
+    color: black; /* Define a cor do texto dos links */
+}
+.dorama table a:hover{
+    color: rgb(149, 45, 180); /*cor do texto dos links quando o mouse passar por cima */
+}
+
+/*ESTILIZANDO O HTML GRUPO*/
+.grupos{
+    background-color: rgb(192, 168, 201);
+    padding: 5%; /*melhora a aparência*/
+}
+.grupos img{
+    display: block;/*garantir que fique centralizada*/
+    margin: 0 auto; 
+    width: 550px;
+    height: 510PX;
+} 
+.grupos h2{
+    text-align: center;
+}
+.músicas h2{
+    text-align: center;
+}
+.músicas h3{
+    text-align: left;
+}
+.músicas li{
+   list-style-type: none;
+   margin: 0;
+   padding: 0;
+}
+.músicas li a {
+  display: block;
+  color:rgb(0, 0, 0);
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  text-align: left;
+  padding: 10px 12px;
+  text-decoration: none;
+}
+.músicas li a:hover {
+  color: gold;
+}
+
+/*ESTILIZANDO O HTML KEULAINY*/
+.keu {
+    background-color: rgb(192, 168, 201);
+    padding: 7%;
+}
+.keu img{
+    width:520px;
+    height:300px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border: 5px;
+    border-style:groove;
+    border-color: rgb(149, 45, 180);
+} 
+.keu h3{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+}

@@ -1,0 +1,26 @@
+body{
+    background-color: rgb(214, 109, 162);
+}
+#ini{
+    font-size: 13px;
+    color: rgb(250, 253, 54);
+}
+.menu {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+ .menu li {
+    float: left;
+} 
+.menu li a {
+    display: block;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+.menu li a:hover {
+    background-color: #111;
+}
